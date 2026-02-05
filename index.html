@@ -8,9 +8,9 @@
 </head>
 <body>
 	<div>
-		<a href="/">Brians Ostebiks</a>
-		<input type="button" value="Menu">
-		<div>
+		<a aria-controls="link" href="/">Brians Ostebiks</a>
+		<input aria-controls="nav_button" aria-describedby="a-button-for-the-nav-bar-click-here-to-show-it" type="button" value="Menu">
+		<div aria-hidden="true">
 			<ul>
 				<li><a href="#!">Forside</a></li>
 				<li><a href="#!">Produkter</a></li>
@@ -20,7 +20,7 @@
 		</div>
 	</div>
 
-	<div>
+	<div aria-describedby="the-main-page">
 		<h1>Brians Ostebiks</h1>
 		<p>Velkommen til min lille forretning. Her kan du købe alverdens oste til fornuftige priser. Jeg elsker ost, og derfor kan du være sikker på, at jeg kun har det allerbedste til dig.</p>
 		
@@ -30,41 +30,41 @@
 			<img src="https://placehold.co/200x200">
 			<p>Denne Rochefort kan kravle hen ad køkkenbordet helt af sig selv.</p>
 			<p>Kr. 97,50</p>
-			<a href="#!/produkter/4432">Læs mere</a>
+			<a aria-controls="link-to-product" href="#!/produkter/4432">Læs mere</a>
 		</div>
 		<div>
 			<h3>Mild Brie</h3>
 			<img src="https://placehold.co/200x200">
 			<p>Hvidskimmelosten alle elsker.</p>
 			<p>Kr. 43,95</p>
-			<a href="#!/produkter/43329">Læs mere</a>
+			<a aria-controls="link-to-product" href="#!/produkter/43329">Læs mere</a>
 		</div>
 		<div>
 			<h3>Potkäse</h3>
 			<img src="https://placehold.co/200x200">
 			<p>Min egen hjemmerørte potkäse.</p>
 			<p>Kr. 52,50</p>
-			<a href="#!/produkter/2342">Læs mere</a>
+			<a aria-controls="link-to-product" href="#!/produkter/2342">Læs mere</a>
 		</div>
 	</div>
 
 	<div>
-		<div>
+		<div aria-describedby="info">
 			<p>Brians Ostebiks</p>
 			<p>Camembert Boulevard 42</p>
 			<p>4242 Nørre Osteved</p>
 			<p>Tlf.: 1243 5687</p>
-			<p><a href="mailto:cheesylove@briansostebiks.dk">cheesylove@briansostebiks.dk</a></p>
+			<p><a aria-controls="link-to-mail" href="mailto:cheesylove@briansostebiks.dk">cheesylove@briansostebiks.dk</a></p>
 		</div>
 		<div>
 			<h1>Find os her</h1>
 			<ul>
-				<li><a href="#!">Facebook</a></li>
-				<li><a href="#!">Instragram</a></li>
-				<li><a href="#!">Twitter</a></li>
+				<li><a aria-controls="link-to-facebook" href="#!">Facebook</a></li>
+				<li><a aria-controls="link-to-instagram" href="#!">Instragram</a></li>
+				<li><a aria-controls="link-to-twitter" href="#!">Twitter</a></li>
 			</ul>
 		</div>
-		<div>
+		<div aria-describedby="copyright">
 			Ophavsret &copy; 2018 Brians Ostebiks. Alle rettigheder forbeholdes.
 		</div>
 	</div>
